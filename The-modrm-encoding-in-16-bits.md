@@ -445,4 +445,6 @@ disasm_one :: proc(bytes: []u8) -> (Instruction, int, bool) {
 }
 ```
 
+In the future if/else chains will be replaced with a table-driven decoder. For now we'll stick to if/else chains, as this allows us to iterate quicker while developing the table format.
+
 In the next part we'll look at some other parts of the instruction encoding, the address and data override bytes and prefix bytes
